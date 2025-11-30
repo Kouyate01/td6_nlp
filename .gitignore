@@ -1,0 +1,31 @@
+data/
+__pycache__/
+*~
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Python
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Résultats d'expérimentation
+resultats_experiments.csv
+
+# Modèles téléchargés
+models/
+.cache/
+
+
+# Configurations sensibles
+config.yml

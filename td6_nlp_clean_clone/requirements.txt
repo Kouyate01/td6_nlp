@@ -1,0 +1,10 @@
+numpy
+pandas
+mlflow
+tqdm
+pyyaml
+sentence-transformers
+scikit-learn
+openai
+FlagEmbedding
+huggingface-hub
